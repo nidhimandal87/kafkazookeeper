@@ -24,7 +24,7 @@ echo "Creating Kafka..."
 kubectl apply -f "$K8S_DIR/kafka-statefulset.yaml"
 
 echo ""
-echo "Waiting for Zookeeper rollout..."
+echo "Waiting for Zookeeper rollout.."
 kubectl rollout status deployment/zookeeper --timeout=180s
 
 echo ""
@@ -44,7 +44,7 @@ echo "Running Producer Job..."
 kubectl apply -f "$K8S_DIR/producer-job.yaml"
 
 echo ""
-echo "Current Cluster Status"
+echo "Current Cluster Status as below"
 echo "=================================================="
 kubectl get pods -o wide
 echo ""
